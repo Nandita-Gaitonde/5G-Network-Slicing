@@ -1,0 +1,19 @@
+NAME                            READY   STATUS             RESTARTS        AGE
+mongodb-0                       1/1     Running            0               3h58m
+open5gs-amf-5f7b75979-slr2q     1/1     Running            0               3h37m
+open5gs-ausf-784c64cb55-h55j9   1/1     Running            0               3h37m
+open5gs-bsf-fcfcf8c4f-swt6f     1/1     Running            0               3h37m
+open5gs-nrf-85dcf76b94-xtm9w    1/1     Running            0               3h37m
+open5gs-nssf-7f8ddff7d6-8ln6x   1/1     Running            0               3h16m
+open5gs-pcf-5475bcd6f8-48xjj    1/1     Running            0               3h37m
+open5gs-scp-785fc45b9b-8drb7    1/1     Running            0               3h37m
+open5gs-smf1-76ffd69d48-6p6kw   1/1     Running            0               3h37m
+open5gs-smf2-5b99cc876b-lvv62   1/1     Running            0               3h37m
+open5gs-udm-5bf55d8997-df5xd    1/1     Running            0               3h37m
+open5gs-udr-8664b9c9f9-v5p59    1/1     Running            0               3h37m
+open5gs-upf1-87679db89-nvk99    1/1     Running            0               3h37m
+open5gs-upf2-8db7dcb4d-jjgl7    1/1     Running            0               3h37m
+ueransim-gnb-79f6cbf55d-fv8vb   1/1     Running            1 (3h33m ago)   3h33m
+ueransim-ue1-5966bc6ccb-c6qxj   1/1     Running            0               37m
+ueransim-ue2-5d55c85c6b-c8xcz   1/1     Running            0               55m
+ueransim-ue3-7657cf4f96-6t8t2   0/1     CrashLoopBackOff   15 (83s ago)    54m

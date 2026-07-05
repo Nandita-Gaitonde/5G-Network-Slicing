@@ -1,0 +1,10 @@
+namespace: open5gs
+
+resources:
+- ue-deployment.yaml
+
+configMapGenerator:
+  - name: ue3-configmap
+    files:
+      - ue3.yaml
+      - wrapper.sh

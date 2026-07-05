@@ -1,0 +1,7 @@
+namespace: open5gs
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+# - network-attachments.yaml
+- network-attachments-ovs.yaml
